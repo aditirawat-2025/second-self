@@ -21,3 +21,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Project data that should stay local
+raw/
