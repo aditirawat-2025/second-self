@@ -91,7 +91,7 @@ Step-by-step build guide: [docs/Implementation-plan.md](docs/Implementation-plan
 
 ## Live demo
 
-Public Streamlit Cloud deployment is planned for next week. For now, run locally with `streamlit run app.py`.
+(https://second-self-gcl9qopbz85vtt5t2zkfe9.streamlit.app/)
 
 ## Notes
 
